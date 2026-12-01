@@ -49,3 +49,36 @@ h1, h2, h3 {
   background: var(--accent-dark);
   color: var(--light);
 }
+
+/* ---------- Navigation ---------- */
+.site-header {
+  background: var(--light);
+  border-bottom: 1px solid var(--pale-blue);
+}
+
+.brand-logo {
+  height: 9rem;
+  width: auto;
+}
+
+.nav-link {
+  color: var(--ink);
+  font-size: .875rem;
+  font-weight: 700;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: var(--accent);
+}
+
+.btn-outline-secondary {
+  --bs-btn-color: var(--secondary);
+  --bs-btn-border-color: var(--logo-blue);
+  --bs-btn-hover-bg: var(--secondary);
+  --bs-btn-hover-border-color: var(--secondary);
+  --bs-btn-hover-color: var(--light);
+  font-weight: 700;
+}
