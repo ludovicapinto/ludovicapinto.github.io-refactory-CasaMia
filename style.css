@@ -1,0 +1,51 @@
+/* ==========================================================
+   CasaMia – base styles
+   Palette (3 main colours + support tones)
+   - Accent (CTA):   #A63A48  warm red from the logo
+   - Secondary:      #1E3A5F  deep blue
+   - Light:          #F1EFEA  off-white for backgrounds
+   ========================================================== */
+
+:root {
+  --accent: #A63A48;
+  --accent-dark: #8E2F3C;
+  --secondary: #1E3A5F;
+  --light: #F1EFEA;
+
+  /* support tones */
+  --logo-blue: #386594;
+  --pale-blue: #DDE7F1;
+  --ink: #17263A;
+  --muted: #44566C;
+}
+
+body {
+  font-family: 'Manrope', system-ui, sans-serif;
+  background: var(--light);
+  color: var(--ink);
+  line-height: 1.6;
+}
+
+h1, h2, h3 {
+  font-family: 'Fraunces', Georgia, serif;
+  font-weight: 500;
+  color: var(--secondary);
+}
+
+/* Booking button: the only red element, so it stands out */
+.btn-accent {
+  background: var(--accent);
+  color: var(--light);
+  border: 0;
+  border-radius: 999px;
+  padding: .9rem 2rem;
+  font-weight: 700;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+
+.btn-accent:hover,
+.btn-accent:focus {
+  background: var(--accent-dark);
+  color: var(--light);
+}
