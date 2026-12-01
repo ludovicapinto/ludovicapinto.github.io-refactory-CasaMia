@@ -8,14 +8,22 @@ const translations = {
     "nav.about": "About us",
     "nav.services": "Services",
     "nav.reviews": "Reviews",
-    "nav.book": "Book"
+    "nav.book": "Book",     "nav.book": "Book",
+    "hero.eyebrow": "Milan apartment",
+    "hero.text": "An entire, light-filled apartment in Milan, all to yourselves. Two bedrooms, room for four, and the city on your doorstep.",
+    "hero.badge1": "2 bedrooms",
+    "hero.badge2": "Sleeps 4"
   },
   it: {
     "nav.home": "Home",
     "nav.about": "Chi siamo",
     "nav.services": "Servizi",
     "nav.reviews": "Recensioni",
-    "nav.book": "Prenota"
+    "nav.book": "Prenota",     "nav.book": "Prenota",
+    "hero.eyebrow": "Appartamento a Milano",
+    "hero.text": "Un appartamento intero e luminoso a Milano, tutto per voi. Due camere da letto, posto per quattro e la città a due passi.",
+    "hero.badge1": "2 camere da letto",
+    "hero.badge2": "4 posti letto"
   }
 };
 
