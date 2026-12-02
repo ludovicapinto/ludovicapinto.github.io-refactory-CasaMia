@@ -144,3 +144,27 @@ h1, h2, h3 {
   letter-spacing: .08em;
   text-transform: uppercase;
 }
+
+/* ---------- Photo carousel ---------- */
+.hero-carousel {
+  border-radius: 1.75rem;
+  overflow: hidden;
+  background: var(--secondary);
+}
+
+.photo-placeholder {
+  aspect-ratio: 4 / 3;
+  width: 100%;
+}
+
+.photo-1 { background: #2D5079; }
+.photo-2 { background: #3A5C86; }
+.photo-3 { background: #5B3B47; }
+.photo-4 { background: #27456B; }
+.photo-5 { background: #33557F; }
+.photo-6 { background: #46607E; }
+
+.carousel-caption {
+  font-family: 'Fraunces', Georgia, serif;
+  font-size: 1.25rem;
+}

@@ -48,20 +48,75 @@
     <main>
     <section class="hero">
       <div class="container">
-        <p class="eyebrow" data-i18n="hero.eyebrow">Milan apartment</p>
-        <h1 class="hero-title">CasaMia</h1>
-        <p class="hero-subtitle">Tra Navigli e Università</p>
-        <p class="hero-text" data-i18n="hero.text">An entire, light-filled apartment in Milan, all to yourselves. Two bedrooms, room for four, and the city on your doorstep.</p>
-        <ul class="hero-badges list-unstyled d-flex flex-wrap gap-2">
-          <li class="badge-pill" data-i18n="hero.badge1">2 bedrooms</li>
-          <li class="badge-pill" data-i18n="hero.badge2">Sleeps 4</li>
-          <li class="badge-pill" data-i18n="hero.badge3">Entire apartment</li>
-        </ul>
-                <div class="hero-cta d-flex flex-wrap align-items-center gap-3">
-          <a class="btn btn-accent" href="#" data-wa target="_blank" rel="noopener">
-            <span data-i18n="cta.whatsapp">Ask us on WhatsApp</span>
-          </a>
-          <a class="btn btn-outline-secondary" href="book.html" data-i18n="cta.check">Check availability</a>
+        <div class="row align-items-center g-5">
+
+          <div class="col-12 col-lg-6">
+            <p class="eyebrow" data-i18n="hero.eyebrow">Milan apartment</p>
+            <h1 class="hero-title">CasaMia</h1>
+            <p class="hero-subtitle">Tra Navigli e Università</p>
+            <p class="hero-text" data-i18n="hero.text">An entire, light-filled apartment in Milan, all to yourselves. Two bedrooms, room for four, and the city on your doorstep.</p>
+            <ul class="hero-badges list-unstyled d-flex flex-wrap gap-2">
+              <li class="badge-pill" data-i18n="hero.badge1">2 bedrooms</li>
+              <li class="badge-pill" data-i18n="hero.badge2">Sleeps 4</li>
+              <li class="badge-pill" data-i18n="hero.badge3">Entire apartment</li>
+            </ul>
+            <div class="hero-cta d-flex flex-wrap align-items-center gap-3">
+              <a class="btn btn-accent" href="#" data-wa target="_blank" rel="noopener">
+                <span data-i18n="cta.whatsapp">Ask us on WhatsApp</span>
+              </a>
+              <a class="btn btn-outline-secondary" href="book.html" data-i18n="cta.check">Check availability</a>
+            </div>
+          </div>
+
+          <div class="col-12 col-lg-6">
+                    <div id="photoCarousel" class="carousel slide hero-carousel" data-bs-ride="false" aria-label="Photos of the apartment">
+              <div class="carousel-indicators">
+                <button type="button" data-bs-target="#photoCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Photo 1"></button>
+                <button type="button" data-bs-target="#photoCarousel" data-bs-slide-to="1" aria-label="Photo 2"></button>
+                <button type="button" data-bs-target="#photoCarousel" data-bs-slide-to="2" aria-label="Photo 3"></button>
+                <button type="button" data-bs-target="#photoCarousel" data-bs-slide-to="3" aria-label="Photo 4"></button>
+                <button type="button" data-bs-target="#photoCarousel" data-bs-slide-to="4" aria-label="Photo 5"></button>
+                <button type="button" data-bs-target="#photoCarousel" data-bs-slide-to="5" aria-label="Photo 6"></button>
+              </div>
+
+              <div class="carousel-inner">
+                <div class="carousel-item active">
+                  <div class="photo-placeholder photo-1" role="img" aria-label="Living area"></div>
+                  <div class="carousel-caption"><p class="mb-0" data-i18n="photo.living">Living area</p></div>
+                </div>
+                <div class="carousel-item">
+                  <div class="photo-placeholder photo-2" role="img" aria-label="Kitchen"></div>
+                  <div class="carousel-caption"><p class="mb-0" data-i18n="photo.kitchen">Kitchen</p></div>
+                </div>
+                <div class="carousel-item">
+                  <div class="photo-placeholder photo-3" role="img" aria-label="First bedroom"></div>
+                  <div class="carousel-caption"><p class="mb-0" data-i18n="photo.bedroom1">First bedroom</p></div>
+                </div>
+                <div class="carousel-item">
+                  <div class="photo-placeholder photo-5" role="img" aria-label="Second bedroom"></div>
+                  <div class="carousel-caption"><p class="mb-0" data-i18n="photo.bedroom2">Second bedroom</p></div>
+                </div>
+                <div class="carousel-item">
+                  <div class="photo-placeholder photo-6" role="img" aria-label="Bathroom"></div>
+                  <div class="carousel-caption"><p class="mb-0" data-i18n="photo.bathroom">Bathroom</p></div>
+                </div>
+                <div class="carousel-item">
+                  <div class="photo-placeholder photo-4" role="img" aria-label="Balcony"></div>
+                  <div class="carousel-caption"><p class="mb-0" data-i18n="photo.balcony">Balcony</p></div>
+                </div>
+              </div>
+
+              <button class="carousel-control-prev" type="button" data-bs-target="#photoCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+              </button>
+              <button class="carousel-control-next" type="button" data-bs-target="#photoCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+              </button>
+            </div>
+          </div>
+
         </div>
       </div>
     </section>

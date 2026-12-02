@@ -12,10 +12,16 @@ const translations = {
     "hero.eyebrow": "Milan apartment",
     "hero.text": "An entire, light-filled apartment in Milan, all to yourselves. Two bedrooms, room for four, and the city on your doorstep.",
     "hero.badge1": "2 bedrooms",
-    "hero.badge2": "Sleeps 4",     "hero.badge2": "Sleeps 4",
+    "hero.badge2": "Sleeps 4",     "hero.badge2": "Sleeps 4",     "hero.badge3": "Entire apartment",
     "cta.whatsapp": "Ask us on WhatsApp",
     "cta.check": "Check availability",
-    "wa.message": "Hello CasaMia! We would like to check availability."
+    "wa.message": "Hello CasaMia! We would like to check availability.", "photo.living": "Living area",
+    "photo.kitchen": "Kitchen",
+    "photo.bedroom": "Bedroom",
+    "photo.balcony": "Balcony",
+    "photo.bedroom1": "First bedroom",
+    "photo.bedroom2": "Second bedroom",
+    "photo.bathroom": "Bathroom",
   },
   it: {
     "nav.home": "Home",
@@ -26,10 +32,16 @@ const translations = {
     "hero.eyebrow": "Appartamento a Milano",
     "hero.text": "Un appartamento intero e luminoso a Milano, tutto per voi. Due camere da letto, posto per quattro e la città a due passi.",
     "hero.badge1": "2 camere da letto",
-    "hero.badge2": "4 posti letto",     "hero.badge2": "4 posti letto",
+    "hero.badge2": "4 posti letto",     "hero.badge2": "4 posti letto",     "hero.badge3": "Appartamento intero", 
     "cta.whatsapp": "Scrivici su WhatsApp",
     "cta.check": "Verifica disponibilità",
-    "wa.message": "Ciao CasaMia! Vorremmo verificare la disponibilità."
+    "wa.message": "Ciao CasaMia! Vorremmo verificare la disponibilità.",  "photo.living": "Zona giorno",
+    "photo.kitchen": "Cucina",
+    "photo.bedroom": "Camera da letto",
+    "photo.balcony": "Balcone",
+    "photo.bedroom1": "Prima camera",
+    "photo.bedroom2": "Seconda camera",
+    "photo.bathroom": "Bagno",
   }
 };
 
