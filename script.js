@@ -12,7 +12,10 @@ const translations = {
     "hero.eyebrow": "Milan apartment",
     "hero.text": "An entire, light-filled apartment in Milan, all to yourselves. Two bedrooms, room for four, and the city on your doorstep.",
     "hero.badge1": "2 bedrooms",
-    "hero.badge2": "Sleeps 4"
+    "hero.badge2": "Sleeps 4",     "hero.badge2": "Sleeps 4",
+    "cta.whatsapp": "Ask us on WhatsApp",
+    "cta.check": "Check availability",
+    "wa.message": "Hello CasaMia! We would like to check availability."
   },
   it: {
     "nav.home": "Home",
@@ -23,7 +26,10 @@ const translations = {
     "hero.eyebrow": "Appartamento a Milano",
     "hero.text": "Un appartamento intero e luminoso a Milano, tutto per voi. Due camere da letto, posto per quattro e la città a due passi.",
     "hero.badge1": "2 camere da letto",
-    "hero.badge2": "4 posti letto"
+    "hero.badge2": "4 posti letto",     "hero.badge2": "4 posti letto",
+    "cta.whatsapp": "Scrivici su WhatsApp",
+    "cta.check": "Verifica disponibilità",
+    "wa.message": "Ciao CasaMia! Vorremmo verificare la disponibilità."
   }
 };
 
@@ -35,6 +41,11 @@ function setLanguage(lang) {
     if (translations[lang][key]) {
       el.textContent = translations[lang][key];
     }
+  });
+    // Update every WhatsApp link with the message in the chosen language
+  document.querySelectorAll("[data-wa]").forEach(function (el) {
+    el.href = "https://wa.me/393925213921?text=" +
+      encodeURIComponent(translations[lang]["wa.message"]);
   });
 
   // The button shows the language you can switch TO
