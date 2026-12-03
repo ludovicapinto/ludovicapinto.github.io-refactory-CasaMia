@@ -22,6 +22,11 @@ const translations = {
     "photo.bedroom1": "First bedroom",
     "photo.bedroom2": "Second bedroom",
     "photo.bathroom": "Bathroom",
+     "concept.eyebrow": "Your home in Milan",
+    "concept.title1": "A little nest,",
+    "concept.title2": "all of it yours.",
+    "concept.p1": "CasaMia is not a hotel room and not a shared flat. It is a whole apartment that is yours for as long as you stay: your own keys, your own kitchen, your own balcony over the city.",
+    "concept.p2": "Close the door behind you and it feels like coming home, only in Milan, between the Navigli and the universities."
   },
   it: {
     "nav.home": "Home",
@@ -42,6 +47,10 @@ const translations = {
     "photo.bedroom1": "Prima camera",
     "photo.bedroom2": "Seconda camera",
     "photo.bathroom": "Bagno",
+     "concept.title1": "Un piccolo rifugio,",
+    "concept.title2": "tutto per te.",
+    "concept.p1": "CasaMia non è una camera d'albergo e non è un appartamento condiviso. È una casa intera che è tua per tutto il tempo del soggiorno: le tue chiavi, la tua cucina, il tuo balcone sulla città.",
+    "concept.p2": "Chiudi la porta alle tue spalle e ti senti a casa, solo che sei a Milano, tra i Navigli e le università."
   }
 };
 

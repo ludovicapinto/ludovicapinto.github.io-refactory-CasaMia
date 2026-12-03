@@ -168,3 +168,47 @@ h1, h2, h3 {
   font-family: 'Fraunces', Georgia, serif;
   font-size: 1.25rem;
 }
+
+/* ---------- Generic sections ---------- */
+:root {
+  --muted-light: #C9D6E5;
+  --card: #FAF9F6;
+}
+
+.section {
+  padding: 5rem 0;
+}
+
+.section-dark {
+  background: var(--secondary);
+  color: var(--light);
+}
+
+.section-dark .section-title {
+  color: var(--light);
+}
+
+.eyebrow-light {
+  color: var(--muted-light);
+}
+
+.section-title {
+  margin: .75rem 0 0;
+  font-size: clamp(2.25rem, 4.6vw, 4rem);
+  line-height: 1.05;
+  letter-spacing: -.015em;
+}
+
+.section-text {
+  max-width: 34rem;
+  margin: 1.25rem 0 0;
+  font-size: 1.125rem;
+}
+
+.section-dark .section-text {
+  color: var(--muted-light);
+}
+
+.rounded-photo {
+  border-radius: 1.75rem;
+}
