@@ -212,6 +212,54 @@
         <a class="btn btn-outline-secondary mt-5" href="services.html" data-i18n="services.more">See all services</a>
       </div>
     </section>
+
+        <section class="section section-pale" id="gallery">
+      <div class="container">
+        <p class="eyebrow" data-i18n="gallery.eyebrow">Gallery</p>
+        <h2 class="section-title">
+          <span data-i18n="gallery.title1">Every room,</span>
+          <em data-i18n="gallery.title2">at a glance.</em>
+        </h2>
+
+        <div class="d-flex flex-wrap align-items-center gap-2 mt-4" role="group" aria-label="Filter photos by room">
+          <button type="button" class="chip active" data-filter="all" aria-pressed="true" data-i18n="gallery.all">All</button>
+          <button type="button" class="chip" data-filter="living" aria-pressed="false" data-i18n="gallery.living">Living area</button>
+          <button type="button" class="chip" data-filter="kitchen" aria-pressed="false" data-i18n="gallery.kitchen">Kitchen</button>
+          <button type="button" class="chip" data-filter="bedrooms" aria-pressed="false" data-i18n="gallery.bedrooms">Bedrooms</button>
+          <button type="button" class="chip" data-filter="bathroom" aria-pressed="false" data-i18n="gallery.bathroom">Bathroom</button>
+          <button type="button" class="chip" data-filter="balcony" aria-pressed="false" data-i18n="gallery.balcony">Balcony</button>
+          <span id="gallery-count" class="ms-2 small text-muted-custom" aria-live="polite"></span>
+        </div>
+
+        <div id="gallery-grid" class="row row-cols-2 row-cols-lg-4 g-3 mt-3" data-filter="all">
+          <!-- Placeholders: replace each photo-placeholder div with <img src="imgs/....jpg" class="w-100" alt="..."> -->
+          <div class="col" data-category="living">
+            <figure class="gallery-tile"><div class="photo-placeholder photo-1" role="img" aria-label="Living area"></div><figcaption data-i18n="photo.living">Living area</figcaption></figure>
+          </div>
+          <div class="col" data-category="living">
+            <figure class="gallery-tile"><div class="photo-placeholder photo-2" role="img" aria-label="Living area"></div><figcaption data-i18n="photo.living">Living area</figcaption></figure>
+          </div>
+          <div class="col" data-category="kitchen">
+            <figure class="gallery-tile"><div class="photo-placeholder photo-3" role="img" aria-label="Kitchen"></div><figcaption data-i18n="photo.kitchen">Kitchen</figcaption></figure>
+          </div>
+          <div class="col" data-category="kitchen">
+            <figure class="gallery-tile"><div class="photo-placeholder photo-4" role="img" aria-label="Kitchen"></div><figcaption data-i18n="photo.kitchen">Kitchen</figcaption></figure>
+          </div>
+          <div class="col" data-category="bedrooms">
+            <figure class="gallery-tile"><div class="photo-placeholder photo-1" role="img" aria-label="Bedroom"></div><figcaption data-i18n="photo.bedroom">Bedroom</figcaption></figure>
+          </div>
+          <div class="col" data-category="bedrooms">
+            <figure class="gallery-tile"><div class="photo-placeholder photo-2" role="img" aria-label="Bedroom"></div><figcaption data-i18n="photo.bedroom">Bedroom</figcaption></figure>
+          </div>
+          <div class="col" data-category="bathroom">
+            <figure class="gallery-tile"><div class="photo-placeholder photo-3" role="img" aria-label="Bathroom"></div><figcaption data-i18n="gallery.bathroom">Bathroom</figcaption></figure>
+          </div>
+          <div class="col" data-category="balcony">
+            <figure class="gallery-tile"><div class="photo-placeholder photo-4" role="img" aria-label="Balcony"></div><figcaption data-i18n="photo.balcony">Balcony</figcaption></figure>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
 
   <!-- Bootstrap 5 scripts and our own script -->

@@ -48,7 +48,17 @@ const translations = {
     "f8.title": "Private bathroom",
     "f8.text": "With bidet and hairdryer.",
     "f9.title": "Linen and towels",
-    "f9.text": "Provided for every bedroom. A non-smoking home."
+    "f9.text": "Provided for every bedroom. A non-smoking home.",
+    "gallery.eyebrow": "Gallery",
+    "gallery.title1": "Every room,",
+    "gallery.title2": "at a glance.",
+    "gallery.all": "All",
+    "gallery.living": "Living area",
+    "gallery.kitchen": "Kitchen",
+    "gallery.bedrooms": "Bedrooms",
+    "gallery.bathroom": "Bathroom",
+    "gallery.balcony": "Balcony",
+    "gallery.count": "Showing {n} of {total} photos"
   },
   it: {
     "nav.home": "Home",
@@ -94,7 +104,17 @@ const translations = {
     "f8.title": "Bagno privato",
     "f8.text": "Con bidet e asciugacapelli.",
     "f9.title": "Biancheria e asciugamani",
-    "f9.text": "Forniti per ogni camera. Casa non fumatori."
+    "f9.text": "Forniti per ogni camera. Casa non fumatori.",
+     "gallery.eyebrow": "Galleria",
+    "gallery.title1": "Ogni stanza,",
+    "gallery.title2": "a colpo d'occhio.",
+    "gallery.all": "Tutte",
+    "gallery.living": "Zona giorno",
+    "gallery.kitchen": "Cucina",
+    "gallery.bedrooms": "Camere da letto",
+    "gallery.bathroom": "Bagno",
+    "gallery.balcony": "Balcone",
+    "gallery.count": "{n} foto su {total}"
   }
 };
 
@@ -116,7 +136,7 @@ function setLanguage(lang) {
   // The button shows the language you can switch TO
   const button = document.getElementById("lang-toggle");
   button.textContent = lang === "en" ? "IT" : "EN";
-
+  updateGalleryCount();
   try {
     localStorage.setItem("lang", lang);
   } catch (e) {
@@ -135,3 +155,41 @@ try {
   saved = localStorage.getItem("lang") || "en";
 } catch (e) {}
 setLanguage(saved);
+
+// ---------- Gallery filter ----------
+function updateGalleryCount() {
+  const grid = document.getElementById("gallery-grid");
+  const label = document.getElementById("gallery-count");
+  if (!grid || !label) return;   // this page has no gallery
+
+  const lang = document.documentElement.lang;
+  const tiles = Array.from(grid.children);
+  const visible = tiles.filter(function (tile) { return !tile.hidden; }).length;
+
+  label.textContent = translations[lang]["gallery.count"]
+    .replace("{n}", visible)
+    .replace("{total}", tiles.length);
+}
+
+function applyGalleryFilter(filter) {
+  const grid = document.getElementById("gallery-grid");
+  if (!grid) return;
+
+  Array.from(grid.children).forEach(function (tile) {
+    tile.hidden = filter !== "all" && tile.dataset.category !== filter;
+  });
+
+  document.querySelectorAll(".chip").forEach(function (chip) {
+    const on = chip.dataset.filter === filter;
+    chip.classList.toggle("active", on);
+    chip.setAttribute("aria-pressed", on ? "true" : "false");
+  });
+
+  updateGalleryCount();
+}
+
+document.querySelectorAll(".chip").forEach(function (chip) {
+  chip.addEventListener("click", function () {
+    applyGalleryFilter(chip.dataset.filter);
+  });
+});
