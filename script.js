@@ -67,7 +67,13 @@ const translations = {
     "reviews.more": "Read all reviews",
     "r1.text": "Sample text. Two or three lines about the apartment: how bright it is, how clean, how well it is equipped.",
     "r2.text": "Sample text. Two or three lines about the position: the Navigli, the universities and getting around Milan.",
-    "r3.text": "Sample text. Two or three lines about the welcome: how quickly the hosts replied and how easy check-in was."
+    "r3.text": "Sample text. Two or three lines about the welcome: how quickly the hosts replied and how easy check-in was.",
+     "location.eyebrow": "Location",
+    "location.title1": "A calm home between",
+    "location.title2": "the canals and the campuses.",
+    "location.text": "Come back from an aperitivo on the Navigli or a day of lectures and find a quiet place to land.",
+    "location.address": "Address",
+    "location.open": "Open in Google Maps"
   },
   it: {
     "nav.home": "Home",
@@ -132,7 +138,13 @@ const translations = {
     "reviews.more": "Leggi tutte le recensioni",
     "r1.text": "Testo di esempio. Due o tre righe sull'appartamento: quanto è luminoso, pulito e ben attrezzato.",
     "r2.text": "Testo di esempio. Due o tre righe sulla posizione: i Navigli, le università e gli spostamenti a Milano.",
-    "r3.text": "Testo di esempio. Due o tre righe sull'accoglienza: la rapidità delle risposte e la facilità del check-in."
+    "r3.text": "Testo di esempio. Due o tre righe sull'accoglienza: la rapidità delle risposte e la facilità del check-in.",
+    "location.eyebrow": "Dove siamo",
+    "location.title1": "Una casa tranquilla tra",
+    "location.title2": "i Navigli e i campus.",
+    "location.text": "Torna da un aperitivo sui Navigli o da una giornata di lezioni e trova un posto tranquillo dove fermarti.",
+    "location.address": "Indirizzo",
+    "location.open": "Apri in Google Maps"
   }
 };
 

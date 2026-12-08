@@ -316,3 +316,21 @@ h1, h2, h3 {
   margin: auto 0 0;
   font-weight: 700;
 }
+/* ---------- Location ---------- */
+.map-frame {
+  border-radius: 1.75rem;
+  overflow: hidden;
+  border: 1px solid var(--muted-light);
+}
+
+.map-frame iframe {
+  border: 0;
+}
+
+.footer-heading-dark {
+  font-size: .8125rem;
+  font-weight: 700;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
