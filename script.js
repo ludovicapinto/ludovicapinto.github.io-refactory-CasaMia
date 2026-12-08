@@ -73,7 +73,11 @@ const translations = {
     "location.title2": "the canals and the campuses.",
     "location.text": "Come back from an aperitivo on the Navigli or a day of lectures and find a quiet place to land.",
     "location.address": "Address",
-    "location.open": "Open in Google Maps"
+    "location.open": "Open in Google Maps",
+    "cta2.title1": "Ready to stay?",
+    "cta2.title2": "Just write to us.",
+    "cta2.text": "Tell us your dates and we will reply personally.",
+    "cta2.email": "Write by email"
   },
   it: {
     "nav.home": "Home",
@@ -144,7 +148,11 @@ const translations = {
     "location.title2": "i Navigli e i campus.",
     "location.text": "Torna da un aperitivo sui Navigli o da una giornata di lezioni e trova un posto tranquillo dove fermarti.",
     "location.address": "Indirizzo",
-    "location.open": "Apri in Google Maps"
+    "location.open": "Apri in Google Maps",
+     "cta2.title1": "Pronti a partire?",
+    "cta2.title2": "Scrivici subito.",
+    "cta2.text": "Dicci le tue date e ti rispondiamo di persona.",
+    "cta2.email": "Scrivici per email"
   }
 };
 

@@ -334,3 +334,22 @@ h1, h2, h3 {
   text-transform: uppercase;
   color: var(--muted);
 }
+/* ---------- Contact call to action ---------- */
+.cta-panel {
+  background: var(--pale-blue);
+  border-radius: 2rem;
+  padding: 3rem;
+}
+
+.cta-panel .section-title {
+  font-size: clamp(2rem, 4vw, 3.25rem);
+}
+
+.cta-panel .btn {
+  padding: .9rem 2rem;
+  border-radius: 999px;
+  font-size: .9375rem;
+  font-weight: 700;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
