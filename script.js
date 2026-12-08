@@ -77,7 +77,9 @@ const translations = {
     "cta2.title1": "Ready to stay?",
     "cta2.title2": "Just write to us.",
     "cta2.text": "Tell us your dates and we will reply personally.",
-    "cta2.email": "Write by email"
+    "cta2.email": "Write by email",
+     "footer.pages": "Pages",
+    "footer.contact": "Contact"
   },
   it: {
     "nav.home": "Home",
@@ -152,7 +154,9 @@ const translations = {
      "cta2.title1": "Pronti a partire?",
     "cta2.title2": "Scrivici subito.",
     "cta2.text": "Dicci le tue date e ti rispondiamo di persona.",
-    "cta2.email": "Scrivici per email"
+    "cta2.email": "Scrivici per email",
+    "footer.pages": "Pagine",
+    "footer.contact": "Contatti"
   }
 };
 
