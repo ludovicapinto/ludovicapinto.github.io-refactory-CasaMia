@@ -58,7 +58,16 @@ const translations = {
     "gallery.bedrooms": "Bedrooms",
     "gallery.bathroom": "Bathroom",
     "gallery.balcony": "Balcony",
-    "gallery.count": "Showing {n} of {total} photos"
+    "gallery.count": "Showing {n} of {total} photos",
+    "reviews.eyebrow": "Reviews",
+    "reviews.title1": "Kind words from",
+    "reviews.title2": "our guests.",
+    "reviews.sample": "Sample",
+    "reviews.note": "Layout placeholders: to be replaced with real guest reviews, shared with the guests' permission.",
+    "reviews.more": "Read all reviews",
+    "r1.text": "Sample text. Two or three lines about the apartment: how bright it is, how clean, how well it is equipped.",
+    "r2.text": "Sample text. Two or three lines about the position: the Navigli, the universities and getting around Milan.",
+    "r3.text": "Sample text. Two or three lines about the welcome: how quickly the hosts replied and how easy check-in was."
   },
   it: {
     "nav.home": "Home",
@@ -114,7 +123,16 @@ const translations = {
     "gallery.bedrooms": "Camere da letto",
     "gallery.bathroom": "Bagno",
     "gallery.balcony": "Balcone",
-    "gallery.count": "{n} foto su {total}"
+    "gallery.count": "{n} foto su {total}",
+     "reviews.eyebrow": "Recensioni",
+    "reviews.title1": "Parole gentili",
+    "reviews.title2": "dai nostri ospiti.",
+    "reviews.sample": "Esempio",
+    "reviews.note": "Segnaposto di layout: da sostituire con recensioni reali degli ospiti, pubblicate con il loro permesso.",
+    "reviews.more": "Leggi tutte le recensioni",
+    "r1.text": "Testo di esempio. Due o tre righe sull'appartamento: quanto è luminoso, pulito e ben attrezzato.",
+    "r2.text": "Testo di esempio. Due o tre righe sulla posizione: i Navigli, le università e gli spostamenti a Milano.",
+    "r3.text": "Testo di esempio. Due o tre righe sull'accoglienza: la rapidità delle risposte e la facilità del check-in."
   }
 };
 
