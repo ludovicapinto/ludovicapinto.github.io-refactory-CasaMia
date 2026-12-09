@@ -498,3 +498,59 @@ h1, h2, h3 {
 .room-more::after {
   content: " →";
 }
+/* ---------- Room page ---------- */
+.back-link {
+  color: var(--logo-blue);
+  font-size: .875rem;
+  font-weight: 700;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  text-decoration: none;
+}
+
+.back-link::before {
+  content: "← ";
+}
+
+.back-link:hover {
+  color: var(--accent);
+}
+
+.info-card {
+  background: var(--card);
+  border: 1px solid var(--pale-blue);
+  border-radius: 1.5rem;
+  padding: 1.75rem 2rem;
+}
+
+.info-title {
+  margin: 0;
+  font-size: 1.625rem;
+  line-height: 1.1;
+}
+
+.room-items {
+  list-style: none;
+  margin: .875rem 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: .5rem;
+}
+
+.room-nav {
+  border-top: 1px solid var(--muted-light);
+  padding-top: 2rem;
+}
+
+.room-nav a {
+  padding: .625rem 0;
+  color: var(--secondary);
+  font-family: 'Fraunces', Georgia, serif;
+  font-size: 1.5rem;
+  text-decoration: none;
+}
+
+.room-nav a:hover {
+  color: var(--accent);
+}
