@@ -554,3 +554,39 @@ h1, h2, h3 {
 .room-nav a:hover {
   color: var(--accent);
 }
+/* ---------- FAQ accordion (Bootstrap, restyled) ---------- */
+.accordion {
+  --bs-accordion-bg: transparent;
+  --bs-accordion-border-color: var(--muted-light);
+  --bs-accordion-btn-bg: transparent;
+  --bs-accordion-active-bg: transparent;
+  --bs-accordion-active-color: var(--secondary);
+  --bs-accordion-btn-focus-box-shadow: 0 0 0 .25rem rgba(56, 101, 148, .25);
+}
+
+.accordion-item {
+  background: transparent;
+  border-left: 0;
+  border-right: 0;
+  border-radius: 0 !important;
+}
+
+.accordion-button {
+  padding: 1.5rem .25rem;
+  background: transparent;
+  color: var(--secondary);
+  font-family: 'Fraunces', Georgia, serif;
+  font-size: 1.375rem;
+}
+
+.accordion-button:not(.collapsed) {
+  background: transparent;
+  color: var(--secondary);
+  box-shadow: none;
+}
+
+.accordion-body {
+  padding: 0 3rem 1.5rem .25rem;
+  color: var(--muted);
+  font-size: 1.0625rem;
+}
