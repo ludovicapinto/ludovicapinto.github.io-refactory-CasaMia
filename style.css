@@ -590,3 +590,133 @@ h1, h2, h3 {
   color: var(--muted);
   font-size: 1.0625rem;
 }
+/* ---------- Booking page ---------- */
+.form-card {
+  background: var(--card);
+  border: 1px solid var(--pale-blue);
+  border-radius: 1.875rem;
+  padding: 2.5rem;
+}
+
+.form-label {
+  margin-bottom: .375rem;
+  font-size: .875rem;
+  font-weight: 700;
+  color: var(--secondary);
+}
+
+.form-control,
+.form-select {
+  min-height: 3rem;
+  border: 1.5px solid var(--logo-blue);
+  border-radius: .875rem;
+  background-color: #fff;
+  color: var(--ink);
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: var(--secondary);
+  box-shadow: 0 0 0 .25rem rgba(56, 101, 148, .25);
+}
+
+.optional {
+  font-weight: 500;
+  color: var(--muted);
+}
+
+.date-warning {
+  margin: -.25rem 0 1rem;
+  font-size: .875rem;
+  font-weight: 600;
+  color: #9A3341;
+}
+
+.wa-preview {
+  background: var(--pale-blue);
+  border-radius: 1.125rem;
+  padding: 1.125rem 1.25rem;
+  line-height: 1.5;
+}
+
+.steps {
+  list-style: none;
+  margin: 1.25rem 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.steps li {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+}
+
+.step-number {
+  flex: 0 0 auto;
+  width: 2.5rem;
+  height: 2.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1.5px solid var(--logo-blue);
+  border-radius: 50%;
+  font-family: 'Fraunces', Georgia, serif;
+  font-size: 1.2rem;
+  color: var(--secondary);
+}
+
+.steps li span:last-child {
+  padding-top: .375rem;
+}
+
+.side-card-dark {
+  background: var(--secondary);
+  color: var(--light);
+  border-radius: 1.875rem;
+  padding: 2.25rem;
+}
+
+.side-title {
+  margin: 0;
+  font-size: 1.75rem;
+  color: var(--light);
+}
+
+.side-card-dark ul {
+  list-style: none;
+  margin: 1.25rem 0 0;
+  padding: 0;
+}
+
+.side-card-dark a {
+  display: inline-block;
+  padding: .375rem 0;
+  color: var(--light);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.side-card-dark a:hover {
+  text-decoration: underline;
+}
+
+.side-card-dark a:focus-visible {
+  outline: 2px solid var(--light);
+  outline-offset: 2px;
+}
+
+.side-address {
+  padding: .375rem 0;
+}
+
+.side-maps {
+  margin-top: 1rem;
+  font-size: .875rem;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  font-weight: 700 !important;
+  box-shadow: inset 0 -2px 0 var(--muted-light);
+}
